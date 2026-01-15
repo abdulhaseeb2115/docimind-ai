@@ -16,7 +16,7 @@ Ask questions. Get answers. Powered by your PDFs.
 
 ---
 
-![DocuMind AI Hero](./image.png)
+![DocuMind AI Hero](./hero-image.png)
 
 ## 📖 About DocuMind AI
 
